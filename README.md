@@ -17,15 +17,15 @@ Passionate Deep Learning and Machine Learning developer with expertise in comput
 
 ### [Computer Vision] Object Detection & Tracking
 Real-time object detection and tracking system using YOLO and DeepSORT
-[![View Project](https://img.shields.io/badge/🔗-View_Project-blue)](/imSaeedAD/Object-Detection-and-Tracking)
+[![View Project](https://img.shields.io/badge/🔗-View_Project-blue)](/imSaeedAD/Deep-learning/blob/main/fasl4_proj3-.ipynb)
 
 ### [NLP] Fake News Detection
-BERT-based model for classifying fake news with 95% accuracy
-[![View Project](https://img.shields.io/badge/🔗-View_Project-green)](/imSaeedAD/Fake-News-Detection)
+BERT-based model for classifying health with 95% accuracy
+[![View Project](https://img.shields.io/badge/🔗-View_Project-green)](/imSaeedAD/Classification/blob/main/health_logistic.ipynb)
 
-### [Time Series] Stock Price Prediction
-LSTM-based stock prediction model with technical indicators
-[![View Project](https://img.shields.io/badge/🔗-View_Project-orange)](/imSaeedAD/Stock-Price-Prediction)
+### [Time Series] Costumers Prediction
+LSTM-based costumers prediction model with technical indicators
+[![View Project](https://img.shields.io/badge/🔗-View_Project-orange)](/imSaeedAD/Clustering/blob/main/clust_k_means-customer-seg.ipynb)
 
 ## 📊 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=imSaeedAD&show_icons=true&theme=radical)
